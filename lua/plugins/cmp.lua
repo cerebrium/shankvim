@@ -1,12 +1,3 @@
-return {
-  {
-    "hrsh7th/nvim-cmp",
-    opts = function(_, opts)
-      local cmp = require("cmp")
-      opts.mapping = vim.tbl_deep_extend("force", opts.mapping, {
-        ["<C-y>"] = cmp.mapping.confirm({ select = true }),
-        ["<CR>"] = cmp.config.disable,
-      })
-    end,
-  },
-}
+-- blink.cmp is the primary completion engine (LazyVim default)
+-- nvim-cmp removed to avoid dual completion conflicts
+return {}
